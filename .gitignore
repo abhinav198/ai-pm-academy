@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.vercel
+.netlify
+.wrangler
+.env*
+.DS_Store
+*.log
+.next-pid
