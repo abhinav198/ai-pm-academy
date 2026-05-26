@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Flesson\u002F[phaseId]\u002F[lessonId]","\u002Fphase\u002F[id]","\u002Fquest\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
